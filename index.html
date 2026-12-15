@@ -1,0 +1,392 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Happy Birthday Basma</title>
+<meta name="claude:search" content="A festive birthday greeting website that opens with a gift box animation, then shows floating balloons, a cake whose candles you can blow out, a video message, a handwritten letter and flip-open notes. Visitors tap to open the gift, play a birthday tune, make a wish and read the notes. Raspberry pink and sunshine yellow party poster style, like a surprise birthday e-card.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Caveat:wght@500;700&family=Nunito:wght@400;700;800&family=Pacifico&display=swap" rel="stylesheet">
+<script>document.documentElement.classList.add('js')</script>
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#c9245a,#2b0a1d);--bg2:light-dark(#ffe3ec,#3e1029);--ink2:light-dark(#3d0b22,#ffe3ec);--wine:light-dark(#8e1240,#1a0612);--frame:light-dark(#3d0b22,#ffd23f);--sun:#ffd23f;--sky:#7fd0ff;--coral:#ff9a7a;--pink:#ff6f9c;--deep:#3d0b22}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html,body{margin:0}
+body{background:var(--bg);color:#fff;font:17px/1.6 Nunito,system-ui,sans-serif;overflow-x:clip}
+h1,h2{font-family:Pacifico,'Brush Script MT',cursive;font-weight:400;line-height:1.1;margin:0}
+h2{font-size:clamp(34px,6vw,52px)}
+p{margin:12px 0 0}
+.band{position:relative;padding-block:clamp(56px,8vw,104px);padding-inline:max(5vw,16px);overflow:hidden}
+.wrap{position:relative;z-index:1;max-width:1120px;margin:0 auto}
+.soft{background:var(--bg2);color:var(--ink2)}
+button{font:inherit;cursor:pointer}
+.btn{min-height:48px;padding:10px 26px;border-radius:999px;border:0;background:var(--sun);color:var(--deep);font-weight:800;box-shadow:0 5px 0 #b88a00;transition:transform .15s}
+.btn:active{transform:translateY(3px);box-shadow:0 2px 0 #b88a00}
+.ghost{background:transparent;color:#fff;box-shadow:inset 0 0 0 2px #fff}
+.ghost:active{box-shadow:inset 0 0 0 2px #fff}
+button:focus-visible{outline:3px solid #fff;outline-offset:4px}
+.soft button:focus-visible{outline-color:var(--ink2)}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+ <defs>
+  <symbol id="bl" viewBox="0 0 60 124">
+   <path d="M30 2C14 2 4 16 4 32c0 20 16 36 24 41l-3 6h10l-3-6c8-5 24-21 24-41C56 16 46 2 30 2Z" fill="currentColor"/>
+   <path d="M30 2C46 2 56 16 56 32c0 20-16 36-24 41" fill="#000" opacity=".13"/>
+   <ellipse cx="19" cy="22" rx="5" ry="10" fill="#fff" opacity=".55" transform="rotate(-22 19 22)"/>
+   <path d="M30 80c-6 9 6 15 0 24s5 11 0 18" stroke="#fff" stroke-opacity=".75" stroke-width="1.6" fill="none"/>
+  </symbol>
+  <pattern id="st" width="10" height="10" patternUnits="userSpaceOnUse" patternTransform="rotate(35)">
+   <rect width="10" height="10" fill="#7fd0ff"/><rect width="4" height="10" fill="#fff"/>
+  </pattern>
+  <clipPath id="t1"><rect x="40" y="210" width="240" height="100" rx="14"/></clipPath>
+  <clipPath id="t2"><rect x="80" y="130" width="160" height="86" rx="12"/></clipPath>
+ </defs>
+</svg>
+
+<style>
+#gift{position:fixed;inset:0;z-index:50;display:none;place-items:center;background:var(--wine);text-align:center;padding:24px;overflow:auto}
+.js #gift{display:grid}
+#gift.gone{opacity:0;visibility:hidden;transition:opacity .7s .9s,visibility 0s 1.6s}
+#gift h1{font-size:clamp(34px,7vw,52px);margin-top:8px}
+#gift p{font-size:19px;margin:10px 0 26px;opacity:.9}
+#box{width:min(250px,62vw);height:auto;overflow:visible;cursor:pointer;animation:wig 2.6s ease-in-out infinite}
+#lid{transform-box:fill-box;transform-origin:50% 100%;transition:transform .9s cubic-bezier(.45,-.4,.4,1.4)}
+#gift.open #box{animation:none}
+#gift.open #lid{transform:translateY(-170px) rotate(-28deg)}
+@keyframes wig{0%,78%,100%{transform:rotate(0)}83%{transform:rotate(-5deg)}88%{transform:rotate(5deg)}93%{transform:rotate(-3deg)}}
+</style>
+<div id="gift" role="dialog" aria-modal="true" aria-label="A surprise">
+ <div>
+  <svg id="box" viewBox="0 0 200 200" aria-hidden="true">
+   <ellipse cx="100" cy="190" rx="84" ry="8" fill="#000" opacity=".28"/>
+   <rect x="30" y="92" width="140" height="96" rx="4" fill="#ffd23f"/>
+   <rect x="112" y="92" width="58" height="96" fill="#000" opacity=".12"/>
+   <rect x="89" y="92" width="22" height="96" fill="#ff6f9c"/>
+   <rect x="30" y="92" width="140" height="10" fill="#000" opacity=".1"/>
+   <g id="lid">
+    <path d="M100 66c-8-18-34-26-38-12-3 11 20 14 38 12Zm0 0c8-18 34-26 38-12 3 11-20 14-38 12Z" fill="#ff6f9c"/>
+    <path d="M100 66c8-18 34-26 38-12 3 11-20 14-38 12Z" fill="#000" opacity=".12"/>
+    <rect x="22" y="66" width="156" height="28" rx="5" fill="#ffe073"/>
+    <rect x="118" y="66" width="60" height="28" fill="#000" opacity=".1"/>
+    <rect x="89" y="66" width="22" height="28" fill="#ff86ad"/>
+   </g>
+  </svg>
+  <h1>A little surprise for you</h1>
+  <p>Anas made this little website just for you</p>
+  <button class="btn" id="openBtn" type="button">Open your gift</button>
+ </div>
+</div>
+
+<style>
+.hero{min-height:100svh;display:grid;align-items:center;padding-block:clamp(40px,6vw,72px)}
+.hero .wrap{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:clamp(16px,4vw,48px);align-items:center;width:100%}
+.hero h1{font-size:clamp(36px,6vw,52px)}
+.name{display:block;font:400 clamp(70px,14vw,140px)/1.05 Pacifico,cursive;color:var(--sun);text-shadow:0 6px 0 var(--wine);margin:4px 0 6px;white-space:nowrap}
+.name span{display:inline-block;animation:hop 1.8s ease-in-out infinite}
+.name span:nth-child(2){animation-delay:.12s}.name span:nth-child(3){animation-delay:.24s}.name span:nth-child(4){animation-delay:.36s}.name span:nth-child(5){animation-delay:.48s}
+@keyframes hop{0%,60%,100%{transform:none}30%{transform:translateY(-14px)}}
+.date{font-weight:800;font-size:clamp(19px,2.4vw,24px)}
+
+.made{font-size:19px;font-weight:700;margin-top:18px;max-width:30ch}
+@media(max-width:760px){.made{margin-inline:auto}}
+#count{display:inline-block;margin-top:10px;padding:4px 14px;border-radius:999px;background:rgba(255,255,255,.16);font-weight:700}
+.row{display:flex;flex-wrap:wrap;gap:14px;margin-top:28px}
+.cakebox{text-align:center}
+#cake{width:min(100%,400px);height:auto;cursor:pointer;overflow:visible}
+.fl{transform-box:fill-box;transform-origin:50% 100%;animation:flick .35s ease-in-out infinite alternate;transition:opacity .3s,transform .3s}
+.fl:nth-of-type(2){animation-delay:-.2s}
+@keyframes flick{from{transform:scale(1,1) rotate(-3deg)}to{transform:scale(.88,1.1) rotate(3deg)}}
+.out .fl{opacity:0;transform:scale(.2)}
+.smoke{opacity:0}
+.out .smoke{animation:smk 1.6s ease-out forwards}
+@keyframes smk{0%{opacity:.8;transform:translateY(0) scale(.6)}100%{opacity:0;transform:translateY(-50px) scale(2)}}
+#wish{min-height:1.6em;font-weight:800;color:var(--sun);margin-top:6px}
+.balloons{position:absolute;inset:0;pointer-events:none;z-index:0}
+.b{position:absolute;width:clamp(48px,7vw,92px);height:auto;aspect-ratio:60/124;animation:float 7s ease-in-out infinite}
+@keyframes float{0%,100%{transform:translateY(0) rotate(-4deg)}50%{transform:translateY(-30px) rotate(4deg)}}
+@media(max-width:760px){.hero .wrap{grid-template-columns:minmax(0,1fr);text-align:center}.row{justify-content:center}.b.hide-s{display:none}}
+</style>
+<header class="band hero">
+ <div class="balloons" aria-hidden="true">
+  <svg class="b" viewBox="0 0 60 124" style="left:3%;top:6%;color:var(--sun)"><use href="#bl"/></svg>
+  <svg class="b" viewBox="0 0 60 124" style="left:9%;bottom:4%;color:var(--sky);animation-delay:-2s"><use href="#bl"/></svg>
+  <svg class="b hide-s" viewBox="0 0 60 124" style="left:44%;top:3%;color:#fff;animation-delay:-4s;animation-duration:8s"><use href="#bl"/></svg>
+  <svg class="b" viewBox="0 0 60 124" style="right:4%;top:8%;color:var(--coral);animation-delay:-1s"><use href="#bl"/></svg>
+  <svg class="b hide-s" viewBox="0 0 60 124" style="right:12%;bottom:6%;color:var(--sun);animation-delay:-3s;animation-duration:9s"><use href="#bl"/></svg>
+ </div>
+ <div class="wrap">
+  <div>
+   <h1>Happy Birthday</h1>
+   <span class="name" aria-label="Basma"><span>B</span><span>a</span><span>s</span><span>m</span><span>a</span></span>
+   <div class="date">16 December</div>
+   <span id="count"></span>
+   <p class="made">I made this little website as my birthday gift to you.</p>
+   <div class="row">
+    <button class="btn" id="song" type="button">Play the birthday song</button>
+    <a class="btn ghost" href="#letter" style="display:inline-grid;place-items:center;text-decoration:none">Read my letter</a>
+   </div>
+  </div>
+  <div class="cakebox">
+   <svg id="cake" viewBox="0 0 320 340" role="img" aria-label="Birthday cake with three candles">
+    <ellipse cx="160" cy="326" rx="132" ry="10" fill="#000" opacity=".22"/>
+    <ellipse cx="160" cy="314" rx="146" ry="16" fill="#fff"/>
+    <ellipse cx="160" cy="312" rx="146" ry="11" fill="#ffe3ec"/>
+    <g clip-path="url(#t1)">
+     <rect x="40" y="210" width="240" height="100" fill="#fff4f7"/>
+     <rect x="206" y="210" width="74" height="100" fill="#f4cfdb"/>
+    </g>
+    <path d="M40 240V222q0-12 12-12h216q12 0 12 12v18q-8 0-10 10-2 12-10 12t-10-12q-2-10-10-10h-18q-8 0-10 18-2 14-12 14t-12-14q-2-18-10-18h-28q-8 0-10 12-2 10-10 10t-10-10q-2-12-10-12H96q-8 0-10 16-2 12-11 12t-11-12q-2-16-10-16Z" fill="#ff6f9c"/>
+    <path d="M206 210h62q12 0 12 12v18q-8 0-10 10-2 12-10 12t-10-12q-2-10-10-10h-18q-8 0-10 18" fill="#000" opacity=".1"/>
+    <g>
+     <rect x="70" y="286" width="12" height="4" rx="2" fill="#ffd23f" transform="rotate(30 76 288)"/>
+     <rect x="112" y="294" width="12" height="4" rx="2" fill="#7fd0ff" transform="rotate(-25 118 296)"/>
+     <rect x="150" y="282" width="12" height="4" rx="2" fill="#ff9a7a" transform="rotate(60 156 284)"/>
+     <rect x="186" y="296" width="12" height="4" rx="2" fill="#ffd23f" transform="rotate(-50 192 298)"/>
+     <rect x="228" y="284" width="12" height="4" rx="2" fill="#7fd0ff" transform="rotate(20 234 286)"/>
+     <rect x="96" y="276" width="12" height="4" rx="2" fill="#ff6f9c" transform="rotate(-70 102 278)"/>
+     <rect x="254" y="294" width="12" height="4" rx="2" fill="#ff9a7a" transform="rotate(45 260 296)"/>
+    </g>
+    <g clip-path="url(#t2)">
+     <rect x="80" y="130" width="160" height="86" fill="#ffd0dd"/>
+     <rect x="186" y="130" width="54" height="86" fill="#000" opacity=".08"/>
+    </g>
+    <path d="M80 156v-14q0-12 12-12h136q12 0 12 12v14q-8 0-10 10-2 10-10 10t-10-10q-2-10-10-10h-20q-8 0-10 14-2 10-10 10t-10-10q-2-14-10-14h-20q-8 0-10 10-2 8-10 8t-10-10q-2-8-10-8Z" fill="#fff"/>
+    <rect x="114" y="84" width="12" height="48" rx="3" fill="url(#st)"/>
+    <rect x="154" y="78" width="12" height="54" rx="3" fill="url(#st)"/>
+    <rect x="194" y="84" width="12" height="48" rx="3" fill="url(#st)"/>
+    <path d="M120 84v-8M160 78v-8M200 84v-8" stroke="#3d0b22" stroke-width="2" stroke-linecap="round"/>
+    <g transform="translate(120 76)"><circle class="smoke" r="5" fill="#fff"/><g class="fl"><circle cy="-10" r="17" fill="#ffd23f" opacity=".25"/><path d="M0-28C9-15 11-6 0 0-11-6-9-15 0-28Z" fill="#ffb627"/><path d="M0-18C5-11 6-5 0-1-6-5-5-11 0-18Z" fill="#fff6c2"/></g></g>
+    <g transform="translate(160 70)"><circle class="smoke" r="5" fill="#fff"/><g class="fl"><circle cy="-10" r="17" fill="#ffd23f" opacity=".25"/><path d="M0-28C9-15 11-6 0 0-11-6-9-15 0-28Z" fill="#ffb627"/><path d="M0-18C5-11 6-5 0-1-6-5-5-11 0-18Z" fill="#fff6c2"/></g></g>
+    <g transform="translate(200 76)"><circle class="smoke" r="5" fill="#fff"/><g class="fl"><circle cy="-10" r="17" fill="#ffd23f" opacity=".25"/><path d="M0-28C9-15 11-6 0 0-11-6-9-15 0-28Z" fill="#ffb627"/><path d="M0-18C5-11 6-5 0-1-6-5-5-11 0-18Z" fill="#fff6c2"/></g></g>
+   </svg>
+   <div><button class="btn" id="blow" type="button">Make a wish and blow</button></div>
+   <p id="wish" aria-live="polite"></p>
+  </div>
+ </div>
+</header>
+
+<style>
+.two{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(28px,5vw,72px);align-items:center}
+@media(max-width:760px){.two{grid-template-columns:minmax(0,1fr)}}
+.tv{position:relative;background:var(--frame);border-radius:30px;padding:16px 16px 40px;margin-top:56px;box-shadow:0 16px 0 rgba(0,0,0,.12)}
+.tv::before,.tv::after{content:"";position:absolute;left:50%;bottom:100%;width:5px;height:58px;border-radius:5px;background:var(--frame);transform-origin:50% 100%;animation:ant 3s ease-in-out infinite}
+.tv::before{transform:rotate(-28deg)}.tv::after{transform:rotate(28deg);animation-delay:-1.5s}
+@keyframes ant{0%,100%{rotate:0deg}50%{rotate:6deg}}
+.knobs{position:absolute;bottom:12px;right:22px;display:flex;gap:10px}
+.knobs i{width:14px;height:14px;border-radius:50%;background:var(--pink)}
+.screen{border-radius:18px;overflow:hidden;aspect-ratio:16/9;background:linear-gradient(135deg,#ff6f9c,#ff9a7a);display:grid;place-items:center;color:#fff;text-align:center}
+.screen.has{aspect-ratio:auto;background:#000}
+.screen video{display:block;width:100%;max-height:72vh;background:#000}
+.play{width:84px;height:84px;border-radius:50%;background:rgba(255,255,255,.25);display:grid;place-items:center;margin:0 auto 10px;animation:pulse 2s ease-in-out infinite}
+@keyframes pulse{50%{transform:scale(1.08)}}
+.screen p{margin:0;font-weight:700}
+</style>
+<section class="band soft" id="video">
+ <div class="wrap two">
+  <div>
+   <h2>A little video for you</h2>
+   <p>I made this video just for you. Turn the sound on, press play, and smile.</p>
+  </div>
+  <div class="tv">
+   <div class="screen" id="vbox">
+    <div>
+     <div class="play"><svg width="34" height="34" viewBox="0 0 24 24" aria-hidden="true"><path d="M7 4.5v15l13-7.5Z" fill="#fff"/></svg></div>
+     <p>Your video will appear here</p>
+    </div>
+   </div>
+   <div class="knobs" aria-hidden="true"><i></i><i></i></div>
+  </div>
+ </div>
+</section>
+
+<style>
+#letter .wrap{max-width:720px}
+#letter h2{text-align:center}
+.paper{position:relative;margin-top:32px;background:#fffaf3 repeating-linear-gradient(transparent 0 39px,#f3c3d2 39px 40px);background-position:0 30px;color:#3d0b22;padding:clamp(28px,5vw,56px);border-radius:6px;box-shadow:0 18px 30px rgba(0,0,0,.22);font:500 clamp(23px,3vw,27px)/40px Caveat,cursive;animation:drift 6s ease-in-out infinite}
+@keyframes drift{0%,100%{transform:rotate(-1.2deg)}50%{transform:rotate(.6deg) translateY(-6px)}}
+.paper p{margin:0 0 40px}
+.paper .sign{margin:0;font-weight:700;font-size:1.15em}
+.stamp{float:right;width:70px;height:88px;margin:-12px -10px 10px 16px;border:3px dashed #ff6f9c;border-radius:6px;display:grid;place-items:center;background:#ffe3ec;transform:rotate(6deg)}
+.stamp svg{width:30px;height:62px;color:var(--pink)}
+</style>
+<section class="band" id="letter">
+ <div class="wrap">
+  <h2>A letter for you</h2>
+  <div class="paper">
+   <div class="stamp" aria-hidden="true"><svg viewBox="0 0 60 124"><use href="#bl"/></svg></div>
+   <p>Dear Basma,</p>
+   <p>Happy Birthday! I'm really glad we got to know each other. Thank you for always being so kind and so much fun to talk to.</p>
+   <p>On your special day I wish you lots of happiness, good health and success. May every one of your dreams come true, this year and always.</p>
+   <p>I made this little website just for you, so you have a birthday gift you can open again whenever you want to smile.</p>
+   <p>Keep smiling, my little friend. You deserve every good thing.</p>
+   <p class="sign">Your best friend,<br>Anas</p>
+  </div>
+ </div>
+</section>
+
+<style>
+.notes{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,220px),1fr));gap:32px 28px;list-style:none;padding:0;margin:40px 0 0}
+.notes li{animation:sway 5s ease-in-out infinite;transform-origin:50% 0}
+.notes li:nth-child(even){animation-delay:-2.5s}
+@keyframes sway{0%,100%{transform:rotate(-2deg)}50%{transform:rotate(2deg)}}
+.note{position:relative;display:block;width:100%;aspect-ratio:1;border:0;padding:0;background:none;color:#3d0b22;perspective:900px}
+.note::before{content:"";position:absolute;z-index:2;top:-11px;left:50%;width:84px;height:24px;background:rgba(255,255,255,.65);transform:translateX(-50%) rotate(-3deg)}
+.note>span{position:absolute;inset:0;display:grid;align-content:center;gap:10px;padding:24px;backface-visibility:hidden;-webkit-backface-visibility:hidden;border-radius:4px;box-shadow:0 12px 18px rgba(0,0,0,.16);transition:transform .7s cubic-bezier(.3,1.3,.5,1);font-family:Caveat,cursive}
+.f{font-size:30px;font-weight:700;line-height:1.1}
+.f small{font:700 13px Nunito,sans-serif;opacity:.7}
+.k{transform:rotateY(180deg);font-size:24px;line-height:1.3}
+.flip .f{transform:rotateY(-180deg)}.flip .k{transform:rotateY(0)}
+.notes li:nth-child(1) span{background:#ffd23f}.notes li:nth-child(2) span{background:#a6dcff}.notes li:nth-child(3) span{background:#ffb8a1}.notes li:nth-child(4) span{background:#fff}
+</style>
+<section class="band soft" id="notes">
+ <div class="wrap">
+  <h2>Open when…</h2>
+  <p>I wrote these little notes for you. Tap one to open it.</p>
+  <ul class="notes">
+   <li><button class="note" type="button" aria-pressed="false"><span class="f">Open when you need a smile<small>tap to open</small></span><span class="k">You are one of the kindest people I know. Keep smiling, it really suits you.</span></button></li>
+   <li><button class="note" type="button" aria-pressed="false"><span class="f">Open when you have a bad day<small>tap to open</small></span><span class="k">Bad days never last. You are stronger than you think, and better days are on the way.</span></button></li>
+   <li><button class="note" type="button" aria-pressed="false"><span class="f">Open when you feel alone<small>tap to open</small></span><span class="k">You are never really alone. Send me a message any time, I'm always happy to talk.</span></button></li>
+   <li><button class="note" type="button" aria-pressed="false"><span class="f">Open on your birthday night<small>tap to open</small></span><span class="k">Close your eyes and make one more wish before you sleep. I hope it comes true this year.</span></button></li>
+  </ul>
+ </div>
+</section>
+
+<style>
+.end{text-align:center;padding-block:clamp(72px,10vw,128px)}
+.end h2{font-size:clamp(40px,8vw,52px)}
+.end .btn{margin-top:28px}
+footer{background:var(--wine);color:#ffe3ec;text-align:center;font-size:14px;padding:18px 16px}
+</style>
+<section class="band end">
+ <div class="balloons" aria-hidden="true">
+  <svg class="b" viewBox="0 0 60 124" style="left:6%;top:18%;color:var(--sky);animation-delay:-3s"><use href="#bl"/></svg>
+  <svg class="b" viewBox="0 0 60 124" style="right:7%;top:12%;color:var(--sun);animation-delay:-1s"><use href="#bl"/></svg>
+ </div>
+ <div class="wrap">
+  <h2>Happy Birthday, Basma</h2>
+  <p>Wishing you the happiest year yet.</p>
+  <button class="btn" id="again" type="button">Celebrate again</button>
+ </div>
+</section>
+<footer>Made by Anas, just for you · 16 December 2026</footer>
+
+<canvas id="fx" aria-hidden="true" style="position:fixed;inset:0;width:100%;height:100%;pointer-events:none;z-index:60"></canvas>
+
+<script>
+{
+const $ = s => document.querySelector(s);
+const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+/* video: set VIDEO to the file name once it is added */
+const VIDEO = 'video.mp4';
+if (VIDEO) {
+  const box = $('#vbox');
+  box.textContent = '';
+  const v = document.createElement('video');
+  v.src = VIDEO; v.poster = 'poster.jpg'; v.controls = true; v.playsInline = true; v.preload = 'metadata';
+  box.append(v); box.classList.add('has');
+}
+
+/* days to go */
+const now = new Date();
+const today = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+const bday = new Date(now.getFullYear(), 11, 16);
+const d = Math.round((bday - today) / 864e5);
+$('#count').textContent = d > 1 ? d + ' days to go' : d === 1 ? 'Tomorrow is your day!' : d === 0 ? 'Today is your day!' : 'Hope your birthday was wonderful';
+
+/* confetti */
+const cv = $('#fx'), cx = cv.getContext('2d');
+let parts = [], raf = 0;
+const cols = ['#ffd23f', '#7fd0ff', '#ffffff', '#ff9a7a', '#ff6f9c'];
+function size() { const r = devicePixelRatio || 1; cv.width = innerWidth * r; cv.height = innerHeight * r; cx.setTransform(r, 0, 0, r, 0, 0); }
+size(); addEventListener('resize', size);
+function burst(x = innerWidth / 2, y = innerHeight / 3, n = 170) {
+  if (reduce) return;
+  for (let i = 0; i < n; i++) {
+    const a = Math.random() * Math.PI * 2, s = 3 + Math.random() * 10;
+    parts.push({ x, y, vx: Math.cos(a) * s, vy: Math.sin(a) * s - 6, r: Math.random() * 6.3, vr: (Math.random() - .5) * .3, w: 6 + Math.random() * 7, h: 4 + Math.random() * 4, c: cols[i % cols.length], t: 0 });
+  }
+  if (!raf) raf = requestAnimationFrame(tick);
+}
+function tick() {
+  cx.clearRect(0, 0, innerWidth, innerHeight);
+  parts = parts.filter(p => p.y < innerHeight + 40 && p.t < 420);
+  for (const p of parts) {
+    p.t++; p.vy += .22; p.vx *= .99; p.x += p.vx; p.y += p.vy; p.r += p.vr;
+    cx.save(); cx.translate(p.x, p.y); cx.rotate(p.r); cx.fillStyle = p.c; cx.fillRect(-p.w / 2, -p.h / 2, p.w, p.h); cx.restore();
+  }
+  raf = parts.length ? requestAnimationFrame(tick) : 0;
+}
+
+/* birthday tune */
+let ac;
+const F = { G4: 392, A4: 440, B4: 493.88, C5: 523.25, D5: 587.33, E5: 659.25, F5: 698.46, G5: 783.99 };
+const tune = [['G4',.75],['G4',.25],['A4',1],['G4',1],['C5',1],['B4',2],['G4',.75],['G4',.25],['A4',1],['G4',1],['D5',1],['C5',2],['G4',.75],['G4',.25],['G5',1],['E5',1],['C5',1],['B4',1],['A4',2],['F5',.75],['F5',.25],['E5',1],['C5',1],['D5',1],['C5',3]];
+function play() {
+  try {
+    ac = ac || new (window.AudioContext || window.webkitAudioContext)();
+    ac.resume();
+    let t = ac.currentTime + .05;
+    const beat = .42;
+    for (const [n, len] of tune) {
+      const o = ac.createOscillator(), g = ac.createGain();
+      o.type = 'triangle'; o.frequency.value = F[n];
+      g.gain.setValueAtTime(0, t);
+      g.gain.linearRampToValueAtTime(.22, t + .02);
+      g.gain.exponentialRampToValueAtTime(.001, t + len * beat * .95);
+      o.connect(g); g.connect(ac.destination);
+      o.start(t); o.stop(t + len * beat);
+      t += len * beat;
+    }
+  } catch (e) {}
+}
+
+/* gift intro */
+const gift = $('#gift');
+function openGift() {
+  if (gift.classList.contains('open')) return;
+  gift.classList.add('open', 'gone');
+  play();
+  setTimeout(() => burst(), reduce ? 0 : 850);
+  setTimeout(() => { gift.style.display = 'none'; $('#song').focus({ preventScroll: true }); }, reduce ? 0 : 1650);
+}
+$('#openBtn').addEventListener('click', openGift);
+$('#box').addEventListener('click', openGift);
+$('#openBtn').focus();
+
+/* candles */
+const cake = $('#cake'), blowBtn = $('#blow'), wish = $('#wish');
+function blow() {
+  const out = cake.classList.toggle('out');
+  blowBtn.textContent = out ? 'Light the candles again' : 'Make a wish and blow';
+  wish.textContent = out ? 'Your wish is on its way!' : '';
+  if (out) { const r = cake.getBoundingClientRect(); burst(r.left + r.width / 2, r.top + r.height * .25, 130); }
+}
+blowBtn.addEventListener('click', blow);
+cake.addEventListener('click', blow);
+
+$('#song').addEventListener('click', play);
+
+/* notes */
+for (const b of document.querySelectorAll('.note')) {
+  b.addEventListener('click', () => { const on = b.classList.toggle('flip'); b.setAttribute('aria-pressed', on); });
+}
+
+/* finale */
+$('#again').addEventListener('click', () => {
+  play();
+  burst(innerWidth * .25, innerHeight * .4);
+  setTimeout(() => burst(innerWidth * .75, innerHeight * .35), 300);
+  setTimeout(() => burst(innerWidth * .5, innerHeight * .25), 600);
+});
+}
+</script>
+</body>
+</html>
