@@ -1,0 +1,59 @@
+{
+  "skills": {
+    "hyperframes": {
+      "commit": "3eaf9df9fe76660a16ca1715b683817d8ee8c83e",
+      "computedHash": "e90be79d6626621139c1fc428299c93ef2c0a5165f73b9f506b9162c75363ee0",
+      "installMode": "copy",
+      "ref": "v0.10.46",
+      "skillPath": "skills/hyperframes/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "hyperframes-cli": {
+      "commit": "3eaf9df9fe76660a16ca1715b683817d8ee8c83e",
+      "computedHash": "1bcb8cc79faa9acdb11a5ebd22748d80638957bf475f4eba8a2843faae1fec3d",
+      "installMode": "copy",
+      "ref": "v0.10.46",
+      "skillPath": "skills/hyperframes-cli/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "hyperframes-registry": {
+      "commit": "3eaf9df9fe76660a16ca1715b683817d8ee8c83e",
+      "computedHash": "cfcf1f25e3591f334dc98e237daf135c89d68f06c1994a18a621fca5cee1c392",
+      "installMode": "copy",
+      "ref": "v0.10.46",
+      "skillPath": "skills/hyperframes-registry/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "media-use": {
+      "commit": "3eaf9df9fe76660a16ca1715b683817d8ee8c83e",
+      "computedHash": "6381fbc619748791807da6e4e5409d1bf7821fb60c0d26888c8563747988b764",
+      "installMode": "copy",
+      "ref": "v0.10.46",
+      "skillPath": "skills/media-use/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "reverse-any-video": {
+      "commit": "3eaf9df9fe76660a16ca1715b683817d8ee8c83e",
+      "computedHash": "7caabe833b4754547172f08c37654a237212b8fa91852f68c722c8c9aee4914b",
+      "installMode": "copy",
+      "ref": "v0.10.46",
+      "skillPath": "skills/reverse-any-video/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    },
+    "style-sampling": {
+      "commit": "3eaf9df9fe76660a16ca1715b683817d8ee8c83e",
+      "computedHash": "363a54cf4d4dc30dc50864405f97267b9d3460fcdf34638149b244d3157f928c",
+      "installMode": "copy",
+      "ref": "v0.10.46",
+      "skillPath": "skills/style-sampling/SKILL.md",
+      "source": "heygen-com/hyperframes",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
